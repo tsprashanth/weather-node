@@ -1,0 +1,16 @@
+{
+  "name": "weather-service",
+  "version": "1.0.0",
+  "description": "Weather forecast service using the National Weather Service API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
